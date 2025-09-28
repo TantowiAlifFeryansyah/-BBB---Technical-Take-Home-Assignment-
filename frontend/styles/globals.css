@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App-wide tweaks */
+:root {
+  --bg: #0b1020;
+  --card: #0f172a;
+  --muted: #94a3b8;
+}
+html, body {
+  height: 100%;
+}
+body {
+  background: #f8fafc;
+}
+.container {
+  @apply max-w-5xl mx-auto px-4;
+}
+.card {
+  @apply bg-white shadow-sm rounded-2xl border border-slate-200;
+}
+.card-header {
+  @apply p-5 border-b border-slate-200;
+}
+.card-body {
+  @apply p-5;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition;
+}
+.btn-primary {
+  @apply bg-slate-900 text-white hover:bg-slate-800;
+}
+.btn-ghost {
+  @apply bg-transparent hover:bg-slate-100 text-slate-700;
+}
+.input, .select {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-400;
+}
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-medium;
+}
+.badge-available { @apply bg-emerald-100 text-emerald-800; }
+.badge-occupied { @apply bg-rose-100 text-rose-800; }
+.badge-cleaning { @apply bg-amber-100 text-amber-800; }
+.badge-maintenance { @apply bg-indigo-100 text-indigo-800; }
+.table {
+  @apply w-full text-sm;
+}
+.table th {
+  @apply text-left font-semibold text-slate-600;
+}
+.table td, .table th {
+  @apply px-3 py-3;
+}
+.table thead {
+  @apply bg-slate-50;
+}
+.table tbody tr {
+  @apply border-t border-slate-200;
+}
+.alert-error {
+  @apply text-sm text-rose-700 bg-rose-50 border border-rose-200 rounded-lg px-3 py-2;
+}
